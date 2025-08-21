@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Credit Card Input Example</title>
+</head>
+<body>
+  <form>
+    <div>
+      <label for="cc-number">Credit Card Number (w/ tab index being a number):</label>
+      <input
+        type="text"
+        id="cc-number"
+        name="cc-number"
+        inputmode="numeric"
+        pattern="\d{13,19}"
+        autocomplete="cc-number"
+        placeholder="1234 5678 9012 3456"
+        tabindex="1"
+        required
+      >
+      <button type="submit">Submit</button>
+    </div>
+
+    <div>
+      <label for="cc-number">Credit Card Number (w/ tab index being a string):</label>
+      <input
+        type="text"
+        id="cc-number"
+        name="cc-number"
+        inputmode="numeric"
+        pattern="\d{13,19}"
+        autocomplete="cc-number"
+        placeholder="1234 5678 9012 3456"
+        tabindex="notanumber"
+        required
+      >
+      <button type="submit">Submit</button>
+    </div>
+
+    <div>
+      <label for="cc-number">Credit Card Number (w/ tab index not specified)</label>
+      <input
+        type="text"
+        id="cc-number"
+        name="cc-number"
+        inputmode="numeric"
+        pattern="\d{13,19}"
+        autocomplete="cc-number"
+        placeholder="1234 5678 9012 3456"
+        required
+      >
+      <button type="submit">Submit</button>
+    </div>
+
+    <div>
+      <label for="cc-number">Credit Card Number (w/ tab index being empty string)</label>
+      <input
+        type="text"
+        id="cc-number"
+        name="cc-number"
+        inputmode="numeric"
+        pattern="\d{13,19}"
+        autocomplete="cc-number"
+        placeholder="1234 5678 9012 3456"
+        tabindex=""
+        required
+      >
+      <button type="submit">Submit</button>
+    </div>
+  </form>
+</body>
+</html>
